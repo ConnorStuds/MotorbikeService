@@ -41,6 +41,28 @@ References consulted:
 
 These references establish general fork design and model-specific parts variants; they do not establish the missing fork-tube protrusion measurement.
 
+## Oil leak research — owner reports and diagnostic leads
+
+Research question: whether oil leakage around the oil tank is discussed by owners of the BMW G/F 650 single-cylinder models.
+
+These are anecdotal owner reports and diagnostic leads only. They do **not** establish a known manufacturing defect, a recall affecting this 2015 motorcycle, or the cause of this bike's leak. Model/year differences must be considered.
+
+Relevant discussions and reports:
+- 2009 G 650 GS owner reported a hairline crack along the top seam of the oil tank. The owner had first replaced hoses without curing the leak. Reddit discussion: https://www.reddit.com/r/bmwmotorrad/comments/1sp40ql/hairline_crack_in_oil_tank/
+- BMW MOA F 650 GS discussion includes an owner whose side oil tank was replaced because it was leaking; replies also suggest checking tank hoses/clamps, drain connections and the bypass valve: https://forums.bmwmoa.org/threads/oil-leak-on-the-frame-06f650gs.49735/
+- F 650 GS owner documented oil seeping from a crack at the top of the oil tank when hot. The report also mentions oil in the airbox; the author later fitted a used replacement tank and did not establish long-term success of an epoxy repair: https://alex31014.wixsite.com/kuladventures/post/2006-bmw-f650gs
+- G 650 GS Sertão owner discussion describes oil escaping from the filler opening. Respondents highlight the dry-sump oil-level checking procedure and possible overfilling, and recommend checking/draining the airbox: https://www.gs-forum.eu/threads/oel-drueckt-aus-einfuellstutzen.184017/
+- A 2015 G 650 GS owner reported a leak from the front-left cylinder-head cover gasket after an overfill incident: https://www.reddit.com/r/Motorrad/comments/ha7jte/
+
+Practical diagnostic leads for this job, without assuming any is the cause:
+1. After cleaning, inspect the oil tank body and seams closely, especially the upper seam, for a crack or fresh seepage. Recheck with the engine safely brought to operating temperature if appropriate.
+2. Inspect all oil tank hoses, unions, clamps, drain connections and seals; trace the highest fresh wet point rather than assuming oil running down the tank originated there.
+3. Verify oil level only by the correct BMW warm-engine dry-sump procedure. A cold reading is not a reliable basis for topping up. If overfill is suspected, check the airbox and its drain for accumulated oil.
+4. Also inspect nearby engine-cover and cylinder-head-cover sealing areas so oil from above is not misattributed to the tank.
+5. Do not treat forum suggestions for epoxy/JB Weld as an approved repair method. Establish the actual material, crack location and repairability; use a suitable replacement or professionally approved repair where required.
+
+No leak source has been confirmed on this motorcycle. These online reports have not been entered in the verified technical specifications database because they are anecdotal and are not verified specifications.
+
 ## Inspection findings log
 
 | Date | Area/component | Finding and condition | Evidence/measurement | Action or recommendation | Status |
