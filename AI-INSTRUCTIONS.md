@@ -1,6 +1,6 @@
 # Instructions for a future ChatGPT assistant
 
-This repository is the durable source of truth for this motorcycle service job. Read `README.md` and all current registers before asking questions or changing records.
+This repository is the durable source of truth for this motorcycle service job. Read `README.md`, `AI-INSTRUCTIONS.md`, `verified-tech-specs.md`, and all current registers before asking questions or changing records.
 
 ## Rules
 - Work only in `ConnorStuds/MotorbikeService`. Never access or modify the separate `conkstuds` repository.
@@ -15,6 +15,15 @@ This repository is the durable source of truth for this motorcycle service job. 
 - Keep the financial summary reconciled to the parts and labour registers. Identify estimates, actuals, payments, balances, and uncertainties separately.
 - Update the handover report only with confirmed work and findings. Include remaining defects, advisories, and work not done.
 - After each meaningful update, update the relevant file(s), README job status, and any affected totals. Confirm what was saved and report any GitHub write failure honestly.
+
+## Verified technical specifications database
+- `verified-tech-specs.md` is the durable, growing database of technical specifications explicitly confirmed and locked in by the workshop operator.
+- Read it before researching, measuring, adjusting, ordering specification-dependent parts, or answering technical questions. Reuse a locked specification only when the vehicle, year, variant, component and measurement context match.
+- Add a specification to this file only when the operator explicitly confirms it as verified/known-good and asks to lock it in. A search result, catalogue entry, assistant suggestion, generic figure or unconfirmed measurement is not enough.
+- For every locked entry, record applicability (make/model/year/variant), component and exact measurement context/datum, value and units, how it was verified, source/evidence, date locked in, and limitations.
+- Keep tentative or conflicting information out of the locked register; leave it in inspection/research notes and clearly label it unverified.
+- Never silently overwrite a locked specification. If later evidence conflicts, flag the discrepancy and ask the operator before changing the locked entry.
+- When a new specification is explicitly locked in, update `verified-tech-specs.md` and preserve the previous record/change history where relevant.
 
 ## Suggested workflow
 1. Establish motorcycle identity (make, model, year, registration, mileage) and customer-reported concern/request.
