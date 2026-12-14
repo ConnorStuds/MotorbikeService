@@ -26,7 +26,9 @@ The 20-minute walk-around was a general informal inspection while working. It do
 | Lower protection | Work completed / work required | Lower bash bars and skid plate removed. One bottom skid-plate bolt missing; identify correct replacement before refitting. |
 | Centre stand | Customer-requested work completed | Centre stand removed at customer's request. Confirm whether this is intended to remain off; inspect remaining mounting area and any stand-related switch/clearance implications if applicable. |
 | Oil contamination | Attention required | Oil reported across oil tank, engine and front half of frame. Area has been cleaned for tracing; broad contamination does not identify the source. |
-| Oil leak diagnosis | Not checked / outstanding | Leak source remains unconfirmed. After suitable pre-start checks, perform controlled stationary leak tracing; record the first fresh wet point. Airbox not yet inspected. Do not road test while leak/safety status is unresolved. |
+| Oil tank level observation | Attention required | With motorcycle stationary for over a week, operator looked through the dipstick/filler opening and could not see any oil in the tank. This is a cold/static observation, not a valid BMW dry-sump level check and does not prove the engine has been run dry or that all oil has escaped. Do not start or crank pending assessment. |
+| Oil tank inspection | Planned / outstanding | Operator intends to remove the oil tank while it appears empty and inspect it for leaks. Tank removal and inspection have **not** yet been reported as completed; record findings before concluding whether tank is leaking. |
+| Oil leak diagnosis | Not checked / outstanding | Leak source remains unconfirmed. Do not run the engine until oil quantity/location and safe lubrication can be established. Airbox not yet inspected. |
 | Front fork tube position | Attention required | Tubes appear incorrectly positioned in yokes. Measure both sides from a common datum; identify fitted fork internals; obtain correct standard-fork BMW data before any adjustment. No protrusion figure is verified. |
 | Handlebar clamp | Attention required | Appears incorrectly installed; exact issue not established. Check correct assembly/orientation and model-specific torque data before road use. |
 | Rear lowering link | Inspection required | Aftermarket link confirmed by customer; make/part number and condition unknown. Inspect installation, fasteners, condition, travel and clearances. |
@@ -50,16 +52,16 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 ### Engine, lubrication and intake
 | Check | Status | Notes |
 |---|---|---|
-| Oil level by correct BMW dry-sump procedure | Not checked | Do not top up from a cold/incorrect reading. |
+| Oil level by correct BMW dry-sump procedure | Attention required | No oil visible through dipstick/filler opening after >1 week stationary. Cold/static observation only; not a valid level check. Do not start/crank or top up blindly. |
 | Oil condition / contamination | Not checked | |
 | Filter, drain plugs, seals and service areas | Not checked | |
-| Oil tank, seams, hoses, unions, clamps and breather | Not checked | Leak tracing outstanding. |
+| Oil tank, seams, hoses, unions, clamps and breather | Attention required | Tank removal and leak inspection planned; not yet performed. |
 | Engine cases/covers/head cover/oil-pressure sender | Not checked | |
 | Crankcase breather and airbox | Not checked | Airbox not removed/inspected. |
 | Air filter and airbox sealing | Not checked | |
 | Intake rubbers, clamps and hoses | Not checked | |
 | Engine mounts and fasteners | Not checked | |
-| Safe stationary running checks: start, idle, noise, smoke, warnings | Not checked | Not yet reported as performed. |
+| Safe stationary running checks: start, idle, noise, smoke, warnings | Unable to check | Do not run until oil quantity/location and safe lubrication have been established. |
 | Scheduled valve/ignition/filter/plug items against service history | Not checked | |
 
 ### Fuel, exhaust and cooling
@@ -160,16 +162,17 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 
 ## Outstanding checks and jobs — live summary
 
-1. Trace and diagnose the oil leak after cleaning; inspect the oil tank, hoses/unions, engine sealing areas, oil-pressure sender and airbox/breather as appropriate.
-2. Check oil level using the correct BMW dry-sump procedure before any engine run.
-3. Measure front fork tube heights, identify fitted fork internals and obtain correct standard-fork specification before adjustment.
-4. Inspect and verify handlebar clamp assembly and torque.
-5. Identify and inspect aftermarket rear lowering link and associated suspension clearances.
-6. Inspect brakes, wheels, tyres, steering bearings, suspension, drivetrain, fuel system, electrical system, controls and chassis using the checklist above.
-7. Confirm missing skid plate bolt specification by comparison with an original bolt; source before refitting.
-8. Inspect remaining accessory wiring before deciding whether the auxiliary-light loom can be reused.
-9. Reassemble, complete static checks and only road test if safe and appropriate.
-10. Mileage reading remains unrecorded but is low priority.
+1. Remove and inspect the apparently empty oil tank for cracks, seam leaks, damage and hose/union faults; record actual findings. Do not assume it is the leak source.
+2. Establish where the engine's oil is currently located and verify a safe oil quantity before any engine start. Do not start or crank while lubrication status is uncertain.
+3. Trace the original oil leak after cleaning; inspect tank, hoses/unions, engine sealing areas, oil-pressure sender and airbox/breather as appropriate.
+4. Measure front fork tube heights, identify fitted fork internals and obtain correct standard-fork specification before adjustment.
+5. Inspect and verify handlebar clamp assembly and torque.
+6. Identify and inspect aftermarket rear lowering link and associated suspension clearances.
+7. Inspect brakes, wheels, tyres, steering bearings, suspension, drivetrain, fuel system, electrical system, controls and chassis using the checklist above.
+8. Confirm missing skid plate bolt specification by comparison with an original bolt; source before refitting.
+9. Inspect remaining accessory wiring before deciding whether the auxiliary-light loom can be reused.
+10. Reassemble, complete static checks and only road test if safe and appropriate.
+11. Mileage reading remains unrecorded but is low priority.
 
 ## Findings and sign-off
 
@@ -181,5 +184,6 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 | F-004 | Rear lowering link | Aftermarket link fitted; details unknown. | Identify and inspect installation/clearances. | Open |
 | F-005 | Skid plate | One bottom fixing bolt missing. | Confirm and source correct bolt. | Open |
 | F-006 | Auxiliary lights/wiring | Lamps removed as junk; loom possibly reusable. | Inspect loom; optional replacement only if wanted. | Open |
+| F-007 | Oil tank / lubrication | No oil visible through dipstick/filler opening after motorcycle stood for over a week. Cold/static observation only; oil location and cause unknown. | Remove and inspect oil tank as planned; establish oil location and safe quantity before any engine start. | Open |
 
 **Current inspection outcome:** In progress. Disassembly and preliminary observations only. No overall roadworthiness sign-off, repair completion or road test recorded.
