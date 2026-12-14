@@ -1,9 +1,9 @@
 # Motorcycle and customer details
 
-- Job status: Not opened
-- Make: TBC
-- Model: TBC
-- Year: TBC
+- Job status: Not opened — initial motorcycle identification recorded
+- Make: BMW
+- Model: GS650 (user's description; exact model designation to confirm, possibly G 650 GS)
+- Year: 2015
 - Registration: TBC
 - VIN/frame number: TBC (only if needed)
 - Mileage: TBC
