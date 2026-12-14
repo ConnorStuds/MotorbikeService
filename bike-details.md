@@ -4,7 +4,7 @@
 - Make: BMW
 - Model: G 650 GS (confirmed by user)
 - Year: 2015
-- Registration: TBC
+- Registration: YP15 CVL
 - VIN/frame number: TBC (only if needed)
 - Mileage: TBC
 - Customer name/contact: TBC
