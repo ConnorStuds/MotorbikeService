@@ -5,12 +5,19 @@ This repository is the durable record for the ongoing service and repair job on 
 ## Working rules
 - Record confirmed facts only; mark unknown details as **TBC**.
 - Keep a chronological work log and itemised parts and labour registers.
-- Track supplier, part number, quantity, prices, order/receipt/fitment status, and returns for every part.
-- Separate parts cost, customer parts charge, labour, and other charges.
+- Track supplier, part number, quantity, prices, order/receipt/fitment status, delivery, and returns.
+- Separate supplier cost, customer parts charge, labour, and other charges.
 - Record customer approval before carrying out additional or unexpected work.
 - Do not mark work or parts as complete unless confirmed.
-- Update the customer handover report when the job is complete.
+- Update the customer handover report only with confirmed work and findings.
 - No photographs are required or expected.
+
+## Inspection system
+
+- [Reusable service and multi-point inspection sheet](service-check-sheet.md) is the master checklist for future jobs. Copy/adapt it for each motorcycle; do not treat it as a manufacturer-issued dealer form or substitute for model-specific service data.
+- [Current BMW job inspection checklist](job-inspection-checklist.md) is the live checklist for this 2015 G 650 GS. Use it to track checks, observations, work required and items not yet inspected.
+- Keep customer-reported symptoms, workshop observations, confirmed diagnoses, recommendations and completed work distinct.
+- Use the status key in the check sheet consistently. Never mark a check OK unless it has actually been performed.
 
 ## Technical reference database
 
@@ -22,6 +29,8 @@ This repository is the durable record for the ongoing service and repair job on 
 - [Verified technical specifications](verified-tech-specs.md)
 - [Bike details](bike-details.md)
 - [Inspection and condition](inspection.md)
+- [Reusable service check sheet](service-check-sheet.md)
+- [Current job inspection checklist](job-inspection-checklist.md)
 - [Work log](work-log.md)
 - [Parts register](parts-register.md)
 - [Labour register](labour-register.md)
@@ -31,4 +40,4 @@ This repository is the durable record for the ongoing service and repair job on 
 
 ## Job status
 
-**Ongoing — inspection and repair work in progress.** The motorcycle has been identified as a 2015 BMW G 650 GS, registration YP15 CVL. It has an aftermarket rear lowering link; the intended front fork setup is standard factory specification. No final diagnosis or handover has been recorded.
+**Ongoing — disassembly and preliminary inspection only.** The motorcycle is a 2015 BMW G 650 GS, registration YP15 CVL. It has an aftermarket rear lowering link. The oil leak source and several preliminary safety-related observations remain unverified. No final diagnosis or handover has been recorded.
