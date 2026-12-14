@@ -10,3 +10,12 @@ Work has commenced. Dates have not yet been supplied; entries are recorded in th
 | Date TBC | Removed left- and right-hand rear pannier brackets, lower bash bars and skid plate. | One skid plate bolt was missing. | Components removed; replacement bolt required before refitting the skid plate. | Confirm correct bolt specification before sourcing. |
 | Date TBC | Removed centre stand at customer's request. | Customer requested removal. | Completed. | Record as customer-requested work. |
 | Date TBC | Began cleaning oil from around the oil tank and engine. | Cleaning undertaken to prepare the area for locating the oil leak. Leak source not yet diagnosed. | Preparation started; diagnosis outstanding. | Do not treat cleaning as a repair or leak resolution. |
+
+## Customer work authorisation
+
+- Date authorisation given: TBC.
+- Customer relationship: Friend of the workshop operator (as reported).
+- Authorisation: Customer has given permission for the workshop to carry out work considered necessary during the job.
+- Pricing arrangement: No fixed total or spending limit agreed at this stage. A final cash amount will be decided on completion.
+- Record all work actually undertaken, parts used and time spent. Keep additional/unexpected work identifiable in the records even where covered by this general permission.
+- This entry records the arrangement as described; it does not imply that any particular repair, part purchase or optional upgrade has been approved unless separately recorded.
