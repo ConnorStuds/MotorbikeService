@@ -1,6 +1,6 @@
 # Instructions for a future ChatGPT assistant
 
-This repository is the durable source of truth for this motorcycle service job. Read `README.md`, `AI-INSTRUCTIONS.md`, `verified-tech-specs.md`, and all current registers before asking questions or changing records.
+This repository is the durable source of truth for this motorcycle service job and its reusable inspection system. Read `README.md`, `AI-INSTRUCTIONS.md`, `verified-tech-specs.md`, the reusable `service-check-sheet.md`, the current `job-inspection-checklist.md`, and all current registers before asking questions or changing records.
 
 ## Rules
 - Work only in `ConnorStuds/MotorbikeService`. Never access or modify the separate `conkstuds` repository.
@@ -9,12 +9,24 @@ This repository is the durable source of truth for this motorcycle service job. 
 - No photographs are required. Work from the user's written descriptions and records.
 - Keep parts, labour, and other costs itemised. Distinguish supplier cost from customer charge; record currency and whether figures include tax when known.
 - For each part record description, supplier, part number, quantity, unit/line cost, customer charge, order date, delivery status/date, fitment status/date, and any return/refund.
-- Log labour by date, task, time, rate, and charge. Do not infer time spent.
+- Log labour by date, task, time, rate, and charge. Do not infer time spent. Use exact minutes as source of truth when converting to hours.
 - Record inspection findings and work actually completed separately from recommendations and outstanding work.
+- Maintain the reusable inspection master in `service-check-sheet.md`; apply it to each job in a separate job-specific checklist. For this job, update `job-inspection-checklist.md`.
+- Use only these checklist statuses: **Not checked**, **OK**, **Attention required**, **Work required**, **N/A**, **Unable to check**. Record findings/measurements/reason alongside the status.
+- Never mark an inspection item OK unless it was actually checked. A general walk-around does not mean every checklist item was inspected.
+- Keep customer-reported symptoms distinct from workshop observations and confirmed diagnoses.
 - Flag unexpected/additional work separately and record whether the customer approved it, when, and any agreed cost before treating it as authorised.
 - Keep the financial summary reconciled to the parts and labour registers. Identify estimates, actuals, payments, balances, and uncertainties separately.
 - Update the handover report only with confirmed work and findings. Include remaining defects, advisories, and work not done.
 - After each meaningful update, update the relevant file(s), README job status, and any affected totals. Confirm what was saved and report any GitHub write failure honestly.
+
+## Inspection workflow
+1. Start from `service-check-sheet.md` and copy/adapt it as the job-specific checklist.
+2. Record the customer's request and reported symptoms separately from workshop findings.
+3. Mark checks as they are actually performed. Add measurements and the specification/source used where relevant.
+4. Convert findings requiring action into entries in `outstanding-work.md`; keep the checklist status aligned with that register.
+5. When work is completed, record it in `work-log.md` and `labour-register.md`, and update the checklist finding/status.
+6. Do not treat a checklist completion as an MOT, manufacturer certification, or roadworthiness certificate. Road-test only when safe, authorised and legally appropriate.
 
 ## Verified technical specifications database
 - `verified-tech-specs.md` is the durable, growing database of technical specifications explicitly confirmed and locked in by the workshop operator.
@@ -25,12 +37,6 @@ This repository is the durable source of truth for this motorcycle service job. 
 - Never silently overwrite a locked specification. If later evidence conflicts, flag the discrepancy and ask the operator before changing the locked entry.
 - When a new specification is explicitly locked in, update `verified-tech-specs.md` and preserve the previous record/change history where relevant.
 
-## Suggested workflow
-1. Establish motorcycle identity (make, model, year, registration, mileage) and customer-reported concern/request.
-2. Record inspection findings before repair decisions.
-3. Research parts and suppliers; compare prices and availability, then record the chosen source and order status.
-4. Obtain and record approval for quoted and additional work.
-5. Maintain work, parts, and labour logs as the job progresses.
-6. Reconcile costs and produce a detailed customer handover when the user confirms the job is complete.
-
-Ask only one concise question at a time, and do not ask again for information already recorded.
+## Communication
+- Ask only one concise question at a time, and do not ask again for information already recorded.
+- When the user asks "what's left to do?", report (1) known work required, (2) attention-required observations needing a decision or diagnosis, and (3) inspections still marked Not checked/Unable to check. Do not mix these into one undifferentiated list.
