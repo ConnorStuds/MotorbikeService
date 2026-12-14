@@ -1,0 +1,185 @@
+# Job inspection checklist — 2015 BMW G 650 GS
+
+Registration: **YP15 CVL**  
+Job status: **In progress — disassembly and preliminary inspection only**  
+Checklist basis: [Reusable motorcycle service and multi-point inspection sheet](service-check-sheet.md)
+
+## Status key
+
+- **Not checked** — not yet inspected/tested.
+- **OK** — checked; no issue found within the scope recorded.
+- **Attention required** — observation or potential defect needs assessment.
+- **Work required** — specific task identified.
+- **N/A** — not applicable.
+- **Unable to check** — explain why.
+
+The 20-minute walk-around was a general informal inspection while working. It does **not** mean every line below has been completed. No mechanical diagnosis, repair, routine service operation, dynamic test or road test has yet been confirmed.
+
+## Current job observations and known work
+
+| Area | Status | Current record / next action |
+|---|---|---|
+| General strip-down | Work completed | All fairings/bodywork removed. Record as disassembly, not inspection sign-off. |
+| Accessory wiring | Work completed | Some excess accessory wiring removed; remaining circuits and loom condition still need inspection. |
+| Auxiliary lights | Work completed / attention required | Broken auxiliary lamps, harness and switch removed. Lamps considered junk; existing loom may be reusable but must be checked before any replacement is connected. |
+| Rear luggage mounts | Work completed | Left and right pannier brackets removed. Mounting points/fasteners condition not yet fully checked. |
+| Lower protection | Work completed / work required | Lower bash bars and skid plate removed. One bottom skid-plate bolt missing; identify correct replacement before refitting. |
+| Centre stand | Customer-requested work completed | Centre stand removed at customer's request. Confirm whether this is intended to remain off; inspect remaining mounting area and any stand-related switch/clearance implications if applicable. |
+| Oil contamination | Attention required | Oil reported across oil tank, engine and front half of frame. Area has been cleaned for tracing; broad contamination does not identify the source. |
+| Oil leak diagnosis | Not checked / outstanding | Leak source remains unconfirmed. After suitable pre-start checks, perform controlled stationary leak tracing; record the first fresh wet point. Airbox not yet inspected. Do not road test while leak/safety status is unresolved. |
+| Front fork tube position | Attention required | Tubes appear incorrectly positioned in yokes. Measure both sides from a common datum; identify fitted fork internals; obtain correct standard-fork BMW data before any adjustment. No protrusion figure is verified. |
+| Handlebar clamp | Attention required | Appears incorrectly installed; exact issue not established. Check correct assembly/orientation and model-specific torque data before road use. |
+| Rear lowering link | Inspection required | Aftermarket link confirmed by customer; make/part number and condition unknown. Inspect installation, fasteners, condition, travel and clearances. |
+| Skid plate bolt | Work required | One bottom bolt missing. Candidate BMW M6 × 25 mm Torx screw is provisional only; physically compare with an original bolt and verify thread, length, head and washer before ordering. |
+
+## Multi-point inspection status
+
+All items below remain **Not checked** unless explicitly noted in the observations above. Do not infer completion from the walk-around or from removing bodywork.
+
+### Initial condition and walk-around
+| Check | Status | Notes |
+|---|---|---|
+| General condition / impact damage | Not checked | |
+| Frame, subframe, welds and corrosion | Not checked | |
+| Bodywork, seat, screens and fastenings | Not checked | Fairings removed; condition of removed items not fully recorded. |
+| Leaks and fluid contamination | Attention required | Widespread oil contamination; source unknown. |
+| Missing, loose, damaged or non-standard parts | Attention required | Missing skid plate bolt; aftermarket rear lowering link; apparent fork/clamp concerns. |
+| Modifications and accessory wiring | Attention required | Aftermarket rear lowering link; accessory wiring partly removed. |
+| VIN/frame number and identification | Not checked | |
+
+### Engine, lubrication and intake
+| Check | Status | Notes |
+|---|---|---|
+| Oil level by correct BMW dry-sump procedure | Not checked | Do not top up from a cold/incorrect reading. |
+| Oil condition / contamination | Not checked | |
+| Filter, drain plugs, seals and service areas | Not checked | |
+| Oil tank, seams, hoses, unions, clamps and breather | Not checked | Leak tracing outstanding. |
+| Engine cases/covers/head cover/oil-pressure sender | Not checked | |
+| Crankcase breather and airbox | Not checked | Airbox not removed/inspected. |
+| Air filter and airbox sealing | Not checked | |
+| Intake rubbers, clamps and hoses | Not checked | |
+| Engine mounts and fasteners | Not checked | |
+| Safe stationary running checks: start, idle, noise, smoke, warnings | Not checked | Not yet reported as performed. |
+| Scheduled valve/ignition/filter/plug items against service history | Not checked | |
+
+### Fuel, exhaust and cooling
+| Check | Status | Notes |
+|---|---|---|
+| Fuel tank, cap, mounts, vents and drains | Not checked | |
+| Fuel lines, unions, pump/filter and leaks | Not checked | |
+| Exhaust headers, joints, silencer, mounts and shields | Not checked | |
+| Exhaust leaks/damage/security | Not checked | |
+| Coolant level/condition | Not checked | If applicable; use correct procedure. |
+| Radiator, hoses, pump, cap and fan | Not checked | If applicable. |
+| Temperature control / warning indication | Not checked | If applicable. |
+
+### Transmission and final drive
+| Check | Status | Notes |
+|---|---|---|
+| Clutch operation/free play/hydraulics | Not checked | |
+| Gear selection and linkage | Not checked | |
+| Chain condition, wear, alignment, slack and lubrication | Not checked | |
+| Sprocket wear/security | Not checked | |
+| Chain guard and drive fasteners | Not checked | |
+
+### Steering, handlebars and suspension
+| Check | Status | Notes |
+|---|---|---|
+| Handlebar/clamp/riser assembly and security | Attention required | Preliminary concern; verify assembly and torque. |
+| Steering lock-to-lock and cable/hose routing | Not checked | |
+| Headstock bearings | Not checked | |
+| Fork tubes: condition, alignment and measured height | Attention required | Apparent incorrect height; measurements not yet taken. |
+| Fork seals/dust seals/bushes | Not checked | |
+| Fork operation/damping/travel | Not checked | |
+| Rear shock and linkage | Not checked | |
+| Swingarm/linkage bearings and pivots | Not checked | |
+| Aftermarket lowering link identification and installation | Attention required | Link confirmed; type/condition/install not checked. |
+| Suspension travel and all clearances | Not checked | Include modified rear ride height. |
+
+### Brakes
+| Check | Status | Notes |
+|---|---|---|
+| Front lever/master cylinder/hoses/unions | Not checked | |
+| Rear pedal/master cylinder/hoses/unions | Not checked | |
+| Brake fluid level/condition/service history | Not checked | |
+| Calipers, pistons, seals, sliders and mounts | Not checked | |
+| Pad thickness measured against correct limit | Not checked | |
+| Disc condition/thickness/runout as required | Not checked | |
+| ABS sensors/rings/wiring/warning lamp | Not checked | If fitted. |
+| Brake operation, return, binding and drag | Not checked | |
+| Brake-light switches, front and rear | Not checked | |
+
+### Wheels and tyres
+| Check | Status | Notes |
+|---|---|---|
+| Front tyre condition/size/type/date code | Not checked | |
+| Rear tyre condition/size/type/date code | Not checked | |
+| Tread depth measured | Not checked | |
+| Tyre pressures measured | Not checked | |
+| Wheels/rims/spokes/fasteners | Not checked | |
+| Wheel bearings | Not checked | |
+| Wheel alignment and clearances | Not checked | |
+| Valves / TPMS if fitted | Not checked | |
+
+### Electrical and instruments
+| Check | Status | Notes |
+|---|---|---|
+| Battery, terminals, earths and mounting | Not checked | |
+| Charging system test | Not checked | |
+| Fuses, relays and wiring condition | Not checked | |
+| Headlamp / beam operation and aim | Not checked | |
+| Tail, stop, position, number-plate and indicator lamps | Not checked | |
+| Horn, switches and hazard lamps if fitted | Not checked | |
+| Instruments, warning lamps, speedometer and odometer | Not checked | Mileage not recorded; low priority. |
+| Diagnostics / ABS / engine-management where fitted | Not checked | |
+| Accessory loom, connectors and unused wiring | Not checked | |
+
+### Controls, stands and rider contact points
+| Check | Status | Notes |
+|---|---|---|
+| Throttle free play and positive return | Not checked | |
+| Clutch control and routing | Not checked | |
+| Brake lever/pedal travel and pivots | Not checked | |
+| Gear lever, foot controls and footrests | Not checked | |
+| Grips, bar ends and mirrors | Not checked | |
+| Side stand, spring, pivot and safety switch | Not checked | |
+| Centre-stand area after removal | Not checked | Stand removed at customer's request. |
+| Seat, racks, pannier mounts and accessory mounts | Not checked | Pannier brackets removed. |
+
+### Final checks and road test
+| Check | Status | Notes |
+|---|---|---|
+| Critical fasteners checked to correct BMW data where required | Not checked | |
+| Guards, mudguards, skid plate and covers secure after refit | Not checked | Skid plate bolt required. |
+| Wiring/hoses clear of pinch, chafe and heat after reassembly | Not checked | |
+| Fluids, tools, rags and loose items accounted for | Not checked | |
+| Manufacturer service schedule/history reconciled | Not checked | |
+| Static functional checks | Not checked | |
+| Road test | Not checked | Only after safety-critical concerns are resolved and road use is judged safe. |
+| Post-test inspection | Not checked | |
+
+## Outstanding checks and jobs — live summary
+
+1. Trace and diagnose the oil leak after cleaning; inspect the oil tank, hoses/unions, engine sealing areas, oil-pressure sender and airbox/breather as appropriate.
+2. Check oil level using the correct BMW dry-sump procedure before any engine run.
+3. Measure front fork tube heights, identify fitted fork internals and obtain correct standard-fork specification before adjustment.
+4. Inspect and verify handlebar clamp assembly and torque.
+5. Identify and inspect aftermarket rear lowering link and associated suspension clearances.
+6. Inspect brakes, wheels, tyres, steering bearings, suspension, drivetrain, fuel system, electrical system, controls and chassis using the checklist above.
+7. Confirm missing skid plate bolt specification by comparison with an original bolt; source before refitting.
+8. Inspect remaining accessory wiring before deciding whether the auxiliary-light loom can be reused.
+9. Reassemble, complete static checks and only road test if safe and appropriate.
+10. Mileage reading remains unrecorded but is low priority.
+
+## Findings and sign-off
+
+| Finding ID | Component | Observation / measurement | Recommendation / action | Status |
+|---|---|---|---|---|
+| F-001 | Oil leak | Widespread oil contamination; source not identified. | Trace source after cleaning. | Open |
+| F-002 | Front forks | Apparent incorrect tube height; no measurements. | Verify internals and factory position. | Open |
+| F-003 | Handlebar clamp | Appears incorrectly installed; exact issue unknown. | Verify assembly and torque. | Open |
+| F-004 | Rear lowering link | Aftermarket link fitted; details unknown. | Identify and inspect installation/clearances. | Open |
+| F-005 | Skid plate | One bottom fixing bolt missing. | Confirm and source correct bolt. | Open |
+| F-006 | Auxiliary lights/wiring | Lamps removed as junk; loom possibly reusable. | Inspect loom; optional replacement only if wanted. | Open |
+
+**Current inspection outcome:** In progress. Disassembly and preliminary observations only. No overall roadworthiness sign-off, repair completion or road test recorded.
