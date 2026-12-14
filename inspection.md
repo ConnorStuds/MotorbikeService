@@ -16,7 +16,8 @@ These are customer-reported statements, not physical inspection findings or a co
 - Left- and right-hand rear pannier brackets, lower bash bars and skid plate have been removed.
 - One skid plate bolt was missing when the skid plate was removed. Correct replacement specification remains to be established.
 - Centre stand removed at the customer's request.
-- Oil around the oil tank and engine is being cleaned to prepare for tracing the leak. The leak source has not yet been identified.
+- Oil contamination is widespread: customer reports oil over essentially the entire oil tank, the engine and the front half of the frame. This describes the spread of the oil, not the point of origin; the leak source has not yet been identified.
+- Oil around the oil tank and engine is being cleaned to prepare for tracing the leak.
 - Front fork tubes appear to be positioned at the wrong height in the yokes. This is a preliminary observation; the protrusion/height has not yet been measured or compared with BMW factory specification. This is a fork tube positioning issue, not a reported preload adjustment issue.
 - Customer confirms the motorcycle has an **aftermarket rear lowering link**. The front forks are intended to remain at **standard factory G 650 GS specification**, not the factory-lowered front-fork configuration.
 - Handlebar clamp appears to be incorrectly installed; exact orientation/fitment issue has not yet been identified or verified against factory information.
@@ -43,6 +44,10 @@ These references establish general fork design and model-specific parts variants
 
 ## Oil leak research — owner reports and diagnostic leads
 
+Additional diagnostic reference:
+- Crossroadz technical notes for the G 650 GS / F 650 GS family describe the engine as dry-sump, flag oil leaks around the oil-pressure sender, and explain that significant oil in the airbox can be associated with overfilling, a counterbalance-shaft seal issue or excessive crankcase pressure. This is an independent specialist reference, not BMW factory repair data: https://www.f650gs.crossroadz.com.au/OtherRepairs.html
+
+
 Research question: whether oil leakage around the oil tank is discussed by owners of the BMW G/F 650 single-cylinder models.
 
 These are anecdotal owner reports and diagnostic leads only. They do **not** establish a known manufacturing defect, a recall affecting this 2015 motorcycle, or the cause of this bike's leak. Model/year differences must be considered.
@@ -59,7 +64,8 @@ Practical diagnostic leads for this job, without assuming any is the cause:
 2. Inspect all oil tank hoses, unions, clamps, drain connections and seals; trace the highest fresh wet point rather than assuming oil running down the tank originated there.
 3. Verify oil level only by the correct BMW warm-engine dry-sump procedure. A cold reading is not a reliable basis for topping up. If overfill is suspected, check the airbox and its drain for accumulated oil.
 4. Also inspect nearby engine-cover and cylinder-head-cover sealing areas so oil from above is not misattributed to the tank.
-5. Do not treat forum suggestions for epoxy/JB Weld as an approved repair method. Establish the actual material, crack location and repairability; use a suitable replacement or professionally approved repair where required.
+5. Include the oil-pressure sender and its sealing area in the inspection; specialist G/F 650 notes report leaks in this area. Check the airbox for an abnormal oil accumulation and inspect the breather routing if oil is present there.
+6. Do not treat forum suggestions for epoxy/JB Weld as an approved repair method. Establish the actual material, crack location and repairability; use a suitable replacement or professionally approved repair where required.
 
 No leak source has been confirmed on this motorcycle. These online reports have not been entered in the verified technical specifications database because they are anecdotal and are not verified specifications.
 
