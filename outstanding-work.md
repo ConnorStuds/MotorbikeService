@@ -1,5 +1,7 @@
 # Outstanding work and approvals
 
+The live inspection tracker is [job-inspection-checklist.md](job-inspection-checklist.md), based on the reusable [service-check-sheet.md](service-check-sheet.md). Use that checklist for individual inspections still outstanding; this register tracks the resulting jobs, defects and decisions.
+
 | ID | Issue / proposed additional work | Reason | Estimated cost/time | Customer approval and date | Status |
 |---|---|---|---|---|---|
 | OW-001 | Identify and source a correct replacement skid plate bolt. | One bolt was found missing when the skid plate was removed. Confirm dimensions, thread and required grade before ordering. | TBC | TBC | Outstanding; not sourced or ordered. |
@@ -9,3 +11,4 @@
 | OW-005 | Check and correct front fork tube height in the yokes if required. | Fork tubes appear to sit at the wrong height in the yokes. Customer confirms the intended front setup is standard factory specification; the rear has an aftermarket lowering link. | TBC | General inspection permission reported; record any corrective work actually carried out. | Verify fitted fork internals are standard, obtain correct BMW specification and measure before adjustment. |
 | OW-006 | Verify handlebar clamp installation. | Handlebar clamp appears incorrectly installed based on a preliminary visual observation. | TBC | General inspection permission reported; record any corrective work actually carried out. | Exact issue and correct installation/torque to be verified before road use. |
 | OW-007 | Inspect aftermarket rear lowering link and related rear suspension setup. | Customer confirms an aftermarket rear lowering link is fitted. | TBC | General inspection permission reported; record any corrective work actually carried out. | Identify link/part number if possible; inspect installation, fasteners, condition, suspension travel and clearances. |
+| OW-008 | Complete the remaining multi-point inspection checks recorded in the live job checklist. | Disassembly and preliminary walk-around only have been reported; individual system checks remain unconfirmed. | TBC | Within the general inspection request; record any additional repair approval as needed. | Open — work through [job-inspection-checklist.md](job-inspection-checklist.md) and update each item only when checked. |
