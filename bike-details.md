@@ -6,7 +6,7 @@
 - Year: 2015
 - Registration: YP15 CVL
 - VIN/frame number: TBC (only if needed)
-- Mileage: TBC
+- Mileage: Not available yet — check and record at a later date (reminder requested)
 - Customer name/contact: TBC
 - Date received: TBC
 - Customer-reported issue/request: TBC
