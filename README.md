@@ -15,4 +15,4 @@ This repository is the durable record for a motorcycle service and repair job.
 See [AI-INSTRUCTIONS.md](AI-INSTRUCTIONS.md) for instructions to a future assistant maintaining this record.
 
 ## Job status
-**Not opened — motorcycle and customer/job details have not yet been supplied.**
+**Not opened — motorcycle identified as a 2015 BMW GS650 (exact model designation to confirm).**
