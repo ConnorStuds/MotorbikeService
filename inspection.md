@@ -17,6 +17,7 @@ These are customer-reported statements, not physical inspection findings or a co
 - One skid plate bolt was missing when the skid plate was removed. Correct replacement specification remains to be established.
 - Centre stand removed at the customer's request.
 - Oil contamination is widespread: customer reports oil over essentially the entire oil tank, the engine and the front half of the frame. This describes the spread of the oil, not the point of origin; the leak source has not yet been identified.
+- Customer explains the motorcycle was ridden for a long time while leaking, so the widespread oil coverage is expected from prolonged riding/airflow. Airbox has not yet been removed or inspected. Customer intends to start the motorcycle soon for a stationary leak-tracing check after cleaning; this has not yet been reported as done.
 - Oil around the oil tank and engine is being cleaned to prepare for tracing the leak.
 - Front fork tubes appear to be positioned at the wrong height in the yokes. This is a preliminary observation; the protrusion/height has not yet been measured or compared with BMW factory specification. This is a fork tube positioning issue, not a reported preload adjustment issue.
 - Customer confirms the motorcycle has an **aftermarket rear lowering link**. The front forks are intended to remain at **standard factory G 650 GS specification**, not the factory-lowered front-fork configuration.
