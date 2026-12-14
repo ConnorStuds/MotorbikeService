@@ -18,17 +18,20 @@ These are customer-reported statements, not physical inspection findings or a co
 - Centre stand removed at the customer's request.
 - Oil around the oil tank and engine is being cleaned to prepare for tracing the leak. The leak source has not yet been identified.
 - Front fork tubes appear to be positioned at the wrong height in the yokes. This is a preliminary observation; the protrusion/height has not yet been measured or compared with BMW factory specification. This is a fork tube positioning issue, not a reported preload adjustment issue.
+- Customer confirms the motorcycle has an **aftermarket rear lowering link**. The front forks are intended to remain at **standard factory G 650 GS specification**, not the factory-lowered front-fork configuration.
 - Handlebar clamp appears to be incorrectly installed; exact orientation/fitment issue has not yet been identified or verified against factory information.
 
 ## Factory reference research — front forks
 
-Vehicle reference: 2015 BMW G 650 GS, registration YP15 CVL. VIN/build specification and whether the motorcycle has standard or lowered suspension have not yet been confirmed.
+Vehicle reference: 2015 BMW G 650 GS, registration YP15 CVL. Customer has clarified that the rear is lowered using an aftermarket lowering link and that the front fork setup should be standard factory specification. The exact VIN/build data and whether the fork internals are in fact standard have not yet been physically verified.
 
 Research findings:
 - BMW's published G 650 GS model information identifies conventional telescopic front forks with 41 mm tubes. BMW's published model specification gives 170 mm front suspension travel for the standard G 650 GS.
-- The 2015 model-specific parts fiche identifies the front fork assemblies and explicitly distinguishes standard (X499A=No) and lowered (X499A=Yes) fork rod variants. Confirm the bike's actual suspension option/build before applying a setup figure.
+- The 2015 model-specific parts fiche explicitly distinguishes standard (X499A=No) and factory-lowered (X499A=Yes) fork rod variants. For this job, use the **standard-fork variant as the intended reference**, subject to checking the fitted fork components.
 - A reliable, model/year-specific factory figure for fork-tube protrusion above the upper yoke has **not** been located in the publicly accessible references checked. Do not assume a millimetre value or use a generic F 650 GS figure as the 2015 G 650 GS setting.
-- Before changing fork height, obtain the correct BMW workshop repair data for this motorcycle/VIN and establish the correct measurement datum and specification. Measure and record left and right fork tube position from the same datum. Check for evidence of previous lowering, non-standard fork internals, bent components or mismatched parts.
+- The aftermarket rear lowering link does not, by itself, establish that the front forks have been internally lowered. Inspect and identify the fitted front fork components before setting their position.
+- Before changing fork height, obtain the correct BMW workshop repair data for this motorcycle/VIN and establish the correct measurement datum and standard-fork specification. Measure and record left and right fork tube position from the same datum. Check for evidence of non-standard fork internals, bent components or mismatched parts.
+- Because the rear ride height has been changed by an aftermarket link, inspect the link installation and condition and assess overall chassis attitude, suspension travel/clearances and related components as part of the safety inspection. Do not assume the rear modification is correctly installed merely because it is present.
 - Do not loosen the yoke clamps or reposition the fork tubes until the correct specification and safe support procedure are established. Verify clamp/axle alignment and all relevant tightening torques from the correct BMW repair information before road testing.
 
 References consulted:
@@ -45,5 +48,6 @@ These references establish general fork design and model-specific parts variants
 | Date TBC | Skid plate fixing | One bolt missing. | Observed during removal of skid plate. | Confirm specification and source replacement before refitting. | Outstanding |
 | Date TBC | Upper engine/oil tank area | Oil contamination present; area being cleaned to enable leak tracing. | No source identified yet. | Reinspect after cleaning and trace leak under controlled conditions. | Diagnosis outstanding |
 | Date TBC | Auxiliary lighting | Removed fog/spotlights considered junk; loom may be reusable. | Lamps removed with harness and switch. | Inspect loom and confirm customer wishes before proposing replacements. | Optional follow-up |
-| Date TBC | Front fork tube position | Fork tubes appear to sit at the wrong height in the yokes. | Visual observation; actual protrusion/height and exact factory protrusion specification not yet established. | Confirm standard/lowered suspension and VIN-specific BMW repair data; measure both sides from the specified datum before adjustment. | Inspection required |
+| Date TBC | Rear suspension lowering | Aftermarket rear lowering link fitted, as reported by customer. | Link type, part number, condition and installation not yet recorded. | Inspect link, mounting/fasteners, clearances and resulting suspension/chassis geometry. | Inspection required |
+| Date TBC | Front fork tube position | Fork tubes appear to sit at the wrong height in the yokes. Customer confirms intended setup is standard factory front forks; rear lowering is via aftermarket link. | Visual observation; actual protrusion/height and exact factory protrusion specification not yet established. | Verify fitted fork internals are standard; obtain correct BMW specification and measure both sides from the specified datum before adjustment. | Inspection required |
 | Date TBC | Handlebar clamp | Clamp appears to be installed incorrectly. | Preliminary visual observation only; exact error not yet established. | Verify correct orientation, assembly and torque against BMW service information before riding. | Inspection required |
