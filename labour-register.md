@@ -6,3 +6,4 @@
 | TBC | Remove excess accessory wiring | 0.17 | TBC | TBC | Covered by general authorisation | Approximate time supplied by workshop operator: 10 minutes. |
 | TBC | Remove damaged auxiliary lights, wiring harness and switch | 0.17 | TBC | TBC | Covered by general authorisation | Approximate time supplied by workshop operator: 10 minutes. |
 | TBC | Remove left and right rear pannier brackets | 0.25 | TBC | TBC | Covered by general authorisation | Time supplied by workshop operator: 15 minutes. |
+| TBC | Remove lower bash bars and skid plate | 0.25 | TBC | TBC | Covered by general authorisation | Time supplied by workshop operator: 15 minutes. |
