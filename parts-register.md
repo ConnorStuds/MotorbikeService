@@ -12,3 +12,4 @@ No parts have been ordered, received or fitted. Keep supplier cost and customer 
 | Item | Quantity | Status | Notes |
 |---|---:|---|---|
 | Cable ties / zip ties | TBC | To buy | General workshop use; size, colour and quantity not specified. Not ordered. |
+| Wet-and-dry abrasive paper | TBC | To buy | Around 1200 grit, suitable for aluminium; intended for polishing/refinishing aluminium rims. Finer grades may be useful for finishing, but exact selection/quantity TBC. Not ordered. |
