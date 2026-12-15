@@ -33,6 +33,7 @@ The 20-minute walk-around was a general informal inspection while working. It do
 | Handlebar clamp | Attention required | Appears incorrectly installed; exact issue not established. Check correct assembly/orientation and model-specific torque data before road use. |
 | Rear lowering link | Inspection required | Aftermarket link confirmed by customer; make/part number and condition unknown. Inspect installation, fasteners, condition, travel and clearances. |
 | Skid plate bolt | Work required | One bottom bolt missing. Candidate BMW M6 × 25 mm Torx screw is provisional only; physically compare with an original bolt and verify thread, length, head and washer before ordering. |
+| Wiring loom under seat | Attention required | Minor tear in loom outer webbing/covering reported; no wires affected. Record as covering damage only; inspect/secure protective covering as appropriate. |
 
 ## Multi-point inspection status
 
@@ -126,15 +127,15 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 ### Electrical and instruments
 | Check | Status | Notes |
 |---|---|---|
-| Battery, terminals, earths and mounting | Not checked | |
+| Battery, terminals, earths and mounting | OK | Battery reported known good. |
 | Charging system test | Not checked | |
-| Fuses, relays and wiring condition | Not checked | |
+| Fuses, relays and wiring condition | Attention required | Overall electrical system reported in good condition. Minor tear in the loom webbing/outer covering under the seat; no wires affected. |
 | Headlamp / beam operation and aim | Not checked | |
 | Tail, stop, position, number-plate and indicator lamps | Not checked | |
 | Horn, switches and hazard lamps if fitted | Not checked | |
 | Instruments, warning lamps, speedometer and odometer | Not checked | Mileage not recorded; low priority. |
 | Diagnostics / ABS / engine-management where fitted | Not checked | |
-| Accessory loom, connectors and unused wiring | Not checked | |
+| Accessory loom, connectors and unused wiring | Attention required | Some excess accessory wiring removed; inspect remaining accessory loom/connectors before deciding whether the auxiliary-light loom can be reused. |
 
 ### Controls, stands and rider contact points
 | Check | Status | Notes |
@@ -185,5 +186,6 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 | F-005 | Skid plate | One bottom fixing bolt missing. | Confirm and source correct bolt. | Open |
 | F-006 | Auxiliary lights/wiring | Lamps removed as junk; loom possibly reusable. | Inspect loom; optional replacement only if wanted. | Open |
 | F-007 | Oil tank / lubrication | No oil visible through dipstick/filler opening after motorcycle stood for over a week (cold/static observation only). Approximately 100 ml added to tank; it entered quickly, level marked, overnight static leak observation pending. | Inspect tank and connections in situ; assess static-test result and establish oil location/quantity. | Open |
+| F-008 | Wiring loom under seat | Minor tear in loom webbing/outer covering; no wires affected. | Inspect and restore/protect covering as appropriate; no conductor damage reported. | Open |
 
 **Current inspection outcome:** In progress. Disassembly and preliminary observations only. No overall roadworthiness sign-off, repair completion or road test recorded.
