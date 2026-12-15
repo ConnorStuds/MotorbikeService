@@ -116,7 +116,7 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 |---|---|---|
 | Front tyre condition/size/type/date code | Not checked | Technical identification recorded: Metzeler Tourance Next, 110/80-19 59V, date code 0321 (week 3 of 2021). Load index 59 (maximum 243 kg per tyre); speed rating V (up to 240 km/h). Physical condition remains to be checked. |
 | Rear tyre condition/size/type/date code | Not checked | |
-| Tread depth measured | Not checked | |
+| Tread depth measured | Attention required | Operator's approximate measurement: 2–3 mm at centre, around 5 mm toward the side/shoulder. Measurement locations and tyre condition across the full circumference still to be checked. |
 | Tyre pressures measured | Not checked | |
 | Wheels/rims/spokes/fasteners | Not checked | |
 | Wheel bearings | Not checked | |
