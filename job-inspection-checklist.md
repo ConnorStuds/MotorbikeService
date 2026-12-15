@@ -67,12 +67,12 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 ### Fuel, exhaust and cooling
 | Check | Status | Notes |
 |---|---|---|
-| Fuel tank, cap, mounts, vents and drains | Not checked | |
-| Fuel lines, unions, pump/filter and leaks | Not checked | |
-| Exhaust headers, joints, silencer, mounts and shields | Not checked | |
-| Exhaust leaks/damage/security | Not checked | |
-| Coolant level/condition | Not checked | If applicable; use correct procedure. |
-| Radiator, hoses, pump, cap and fan | Not checked | If applicable. |
+| Fuel tank, cap, mounts, vents and drains | OK | Operator reports tank secure/sound; cap OK and vents clear and working. |
+| Fuel lines, unions, pump/filter and leaks | OK | Operator reports fuel lines intact and system functioning; no leak reported. |
+| Exhaust headers, joints, silencer, mounts and shields | Attention required | Header bolts corroded but reported solid. Exhaust pipes and mounts show no visible holes or damage. |
+| Exhaust leaks/damage/security | OK | No visible holes or damage to exhaust pipes or mounts reported. Header bolt corrosion noted separately. |
+| Coolant level/condition | OK | Coolant reported at nominal level. |
+| Radiator, hoses, pump, cap and fan | OK | Radiator reported free of damage and watertight; water pump and fan reported working. |
 | Temperature control / warning indication | Not checked | If applicable. |
 
 ### Transmission and final drive
