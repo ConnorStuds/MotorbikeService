@@ -101,8 +101,8 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 ### Brakes
 | Check | Status | Notes |
 |---|---|---|
-| Front lever/master cylinder/hoses/unions | Attention required | Front brake fluid level reported good; overall operation good with minimal drag. Hose/unions and lever/master-cylinder condition not separately confirmed. |
-| Rear pedal/master cylinder/hoses/unions | Attention required | Rear brake fluid level and pedal operation reported good; hoses/unions and master-cylinder condition not separately confirmed. |
+| Front lever/master cylinder/hoses/unions | Attention required | Front brake fluid level and operation reported good with minimal drag. Brake hoses/clamps and hard lines visually appear sound; mild surface corrosion on a couple of clamps and on hard lines. Lever/master-cylinder condition not separately detailed. |
+| Rear pedal/master cylinder/hoses/unions | Attention required | Rear brake fluid level and pedal operation reported good. Brake hoses/clamps and hard lines visually appear sound; mild surface corrosion on a couple of clamps and on hard lines. Master-cylinder condition not separately detailed. |
 | Brake fluid level/condition/service history | Not checked | |
 | Calipers, pistons, seals, sliders and mounts | Not checked | |
 | Pad thickness measured against correct limit | Work required | Front pads require replacement. Rear pads have approximately 2–3 mm usable material remaining before replacement is due, per operator estimate. |
