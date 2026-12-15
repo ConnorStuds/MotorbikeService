@@ -102,13 +102,13 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 | Check | Status | Notes |
 |---|---|---|
 | Front lever/master cylinder/hoses/unions | Attention required | Front brake fluid level reported good; overall operation good with minimal drag. Hose/unions and lever/master-cylinder condition not separately confirmed. |
-| Rear pedal/master cylinder/hoses/unions | Not checked | |
+| Rear pedal/master cylinder/hoses/unions | Attention required | Rear brake fluid level and pedal operation reported good; hoses/unions and master-cylinder condition not separately confirmed. |
 | Brake fluid level/condition/service history | Not checked | |
 | Calipers, pistons, seals, sliders and mounts | Not checked | |
-| Pad thickness measured against correct limit | Work required | Front brake pads reported due for replacement. Thickness not measured/recorded. |
-| Disc condition/thickness/runout as required | Attention required | Front discs described as used but working. Thickness, runout and minimum-limit measurements not recorded. |
+| Pad thickness measured against correct limit | Work required | Front pads require replacement. Rear pads have approximately 2–3 mm usable material remaining before replacement is due, per operator estimate. |
+| Disc condition/thickness/runout as required | Attention required | Front discs described as used but working; thickness/runout not measured. Rear rotor reported in good condition. |
 | ABS sensors/rings/wiring/warning lamp | Not checked | If fitted. |
-| Brake operation, return, binding and drag | OK | Front brake overall function reported good with minimal drag. |
+| Brake operation, return, binding and drag | OK | Front and rear brake operation reported good; minimal drag at both ends. |
 | Brake-light switches, front and rear | Not checked | |
 
 ### Wheels and tyres
