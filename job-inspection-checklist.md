@@ -27,7 +27,7 @@ The 20-minute walk-around was a general informal inspection while working. It do
 | Centre stand | Customer-requested work completed | Centre stand removed at customer's request. Confirm whether this is intended to remain off; inspect remaining mounting area and any stand-related switch/clearance implications if applicable. |
 | Oil contamination | Attention required | Oil reported across oil tank, engine and front half of frame. Area has been cleaned for tracing; broad contamination does not identify the source. |
 | Oil tank level observation | Attention required | With motorcycle stationary for over a week, operator looked through the dipstick/filler opening and could not see any oil in the tank. This is a cold/static observation, not a valid BMW dry-sump level check and does not prove the engine has been run dry or that all oil has escaped. Do not start or crank pending assessment. |
-| Oil tank inspection | Planned / outstanding | Operator intends to remove the oil tank while it appears empty and inspect it for leaks. Tank removal and inspection have **not** yet been reported as completed; record findings before concluding whether tank is leaking. |
+| Oil tank inspection | Planned / outstanding | Tank removal has been cancelled because access is awkward. Inspect the tank, seams, hoses, unions and connections in situ; no tank removal has been performed. |
 | Oil leak diagnosis | Not checked / outstanding | Leak source remains unconfirmed. Do not run the engine until oil quantity/location and safe lubrication can be established. Airbox not yet inspected. |
 | Front fork tube position | Attention required | Tubes appear incorrectly positioned in yokes. Measure both sides from a common datum; identify fitted fork internals; obtain correct standard-fork BMW data before any adjustment. No protrusion figure is verified. |
 | Handlebar clamp | Attention required | Appears incorrectly installed; exact issue not established. Check correct assembly/orientation and model-specific torque data before road use. |
@@ -55,7 +55,7 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 | Oil level by correct BMW dry-sump procedure | Attention required | No oil visible through dipstick/filler opening after >1 week stationary. Cold/static observation only; not a valid level check. Do not start/crank or top up blindly. |
 | Oil condition / contamination | Not checked | |
 | Filter, drain plugs, seals and service areas | Not checked | |
-| Oil tank, seams, hoses, unions, clamps and breather | Attention required | Tank removal and leak inspection planned; not yet performed. |
+| Oil tank, seams, hoses, unions, clamps and breather | Attention required | Inspect in situ; tank removal cancelled. Operator added approximately 100 ml of oil, which entered the tank quickly, marked the level and left it for an overnight static leak observation. Outcome pending. |
 | Engine cases/covers/head cover/oil-pressure sender | Not checked | |
 | Crankcase breather and airbox | Not checked | Airbox not removed/inspected. |
 | Air filter and airbox sealing | Not checked | |
@@ -114,7 +114,7 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 ### Wheels and tyres
 | Check | Status | Notes |
 |---|---|---|
-| Front tyre condition/size/type/date code | Not checked | |
+| Front tyre condition/size/type/date code | Not checked | Technical identification recorded: Metzeler Tourance Next, 110/80-19, date code 0321 (week 3 of 2021). Physical condition remains to be checked. |
 | Rear tyre condition/size/type/date code | Not checked | |
 | Tread depth measured | Not checked | |
 | Tyre pressures measured | Not checked | |
@@ -162,7 +162,7 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 
 ## Outstanding checks and jobs — live summary
 
-1. Remove and inspect the apparently empty oil tank for cracks, seam leaks, damage and hose/union faults; record actual findings. Do not assume it is the leak source.
+1. Inspect the oil tank in situ for cracks, seam leaks, damage and hose/union faults; tank removal has been cancelled. Record actual findings. Do not assume it is the leak source.
 2. Establish where the engine's oil is currently located and verify a safe oil quantity before any engine start. Do not start or crank while lubrication status is uncertain.
 3. Trace the original oil leak after cleaning; inspect tank, hoses/unions, engine sealing areas, oil-pressure sender and airbox/breather as appropriate.
 4. Measure front fork tube heights, identify fitted fork internals and obtain correct standard-fork specification before adjustment.
@@ -184,6 +184,6 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 | F-004 | Rear lowering link | Aftermarket link fitted; details unknown. | Identify and inspect installation/clearances. | Open |
 | F-005 | Skid plate | One bottom fixing bolt missing. | Confirm and source correct bolt. | Open |
 | F-006 | Auxiliary lights/wiring | Lamps removed as junk; loom possibly reusable. | Inspect loom; optional replacement only if wanted. | Open |
-| F-007 | Oil tank / lubrication | No oil visible through dipstick/filler opening after motorcycle stood for over a week. Cold/static observation only; oil location and cause unknown. | Remove and inspect oil tank as planned; establish oil location and safe quantity before any engine start. | Open |
+| F-007 | Oil tank / lubrication | No oil visible through dipstick/filler opening after motorcycle stood for over a week (cold/static observation only). Approximately 100 ml added to tank; it entered quickly, level marked, overnight static leak observation pending. | Inspect tank and connections in situ; assess static-test result and establish oil location/quantity. | Open |
 
 **Current inspection outcome:** In progress. Disassembly and preliminary observations only. No overall roadworthiness sign-off, repair completion or road test recorded.
