@@ -78,10 +78,10 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 ### Transmission and final drive
 | Check | Status | Notes |
 |---|---|---|
-| Clutch operation/free play/hydraulics | Not checked | |
-| Gear selection and linkage | Not checked | |
-| Chain condition, wear, alignment, slack and lubrication | Not checked | |
-| Sprocket wear/security | Not checked | |
+| Clutch operation/free play/hydraulics | OK | Operator reports clutch operates correctly on road test and free play is acceptable. |
+| Gear selection and linkage | OK | Gearbox reported sound based on road-test assessment; no obvious issues reported. |
+| Chain condition, wear, alignment, slack and lubrication | Attention required | Chain appears almost new apart from dirt; tension reported good. Clean and inspect fully; check front sprocket cover/front sprocket next time workshop tasks are requested. |
+| Sprocket wear/security | Attention required | Rear sprocket appears almost new; front sprocket not yet checked. Reminder: inspect front sprocket/teeth and security. |
 | Chain guard and drive fasteners | Not checked | |
 
 ### Steering, handlebars and suspension
