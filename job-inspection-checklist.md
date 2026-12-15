@@ -114,7 +114,7 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 ### Wheels and tyres
 | Check | Status | Notes |
 |---|---|---|
-| Front tyre condition/size/type/date code | Not checked | Technical identification recorded: Metzeler Tourance Next, 110/80-19 59V, date code 0321 (week 3 of 2021). Load index 59 (maximum 243 kg per tyre); speed rating V (up to 240 km/h). Physical condition remains to be checked. |
+| Front tyre condition/size/type/date code | Attention required | Metzeler Tourance Next, 110/80-19 59V, date code 0321 (week 3 of 2021). Operator reports no visible cracking, cuts, punctures or bulges; some normal squaring-off. Centre tread approx. 2–3 mm, side/shoulder approx. 5 mm. |
 | Rear tyre condition/size/type/date code | Attention required | Michelin Anakee Adventure, 140/80 R17 69H; date code 4421 (week 44 of 2021). Approx. 6–7 mm centre tread; operator reports tyre looks sound with no visible cracks, cuts, punctures or bulges, but is somewhat squared off. Unusual shoulder tread pattern/possible indicators noted; no defect confirmed. |
 | Tread depth measured | Attention required | Front: operator's approximate measurement 2–3 mm at centre, around 5 mm toward side/shoulder. Rear: approx. 6–7 mm centre; possible side wear indicators appear to show 1–2 mm. Rear indicator identification and measurements require confirmation. |
 | Tyre pressures measured | Not checked | |
