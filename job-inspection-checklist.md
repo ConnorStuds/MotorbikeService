@@ -128,10 +128,10 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 | Check | Status | Notes |
 |---|---|---|
 | Battery, terminals, earths and mounting | OK | Battery reported known good. |
-| Charging system test | Not checked | |
+| Charging system test | OK | Charging system reported working on arrival; no separate measured output test recorded. |
 | Fuses, relays and wiring condition | Attention required | Overall electrical system reported in good condition. Minor tear in the loom webbing/outer covering under the seat; no wires affected. |
-| Headlamp / beam operation and aim | Not checked | |
-| Tail, stop, position, number-plate and indicator lamps | Not checked | |
+| Headlamp / beam operation and aim | OK | All lights reported working; beam aim not separately assessed. |
+| Tail, stop, position, number-plate and indicator lamps | OK | All lights reported working. |
 | Horn, switches and hazard lamps if fitted | Not checked | |
 | Instruments, warning lamps, speedometer and odometer | Not checked | Mileage not recorded; low priority. |
 | Diagnostics / ABS / engine-management where fitted | Not checked | |
