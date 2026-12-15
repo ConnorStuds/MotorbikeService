@@ -106,7 +106,7 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 | Brake fluid level/condition/service history | Not checked | |
 | Calipers, pistons, seals, sliders and mounts | Not checked | |
 | Pad thickness measured against correct limit | Work required | Front brake pads reported due for replacement. Thickness not measured/recorded. |
-| Disc condition/thickness/runout as required | Not checked | |
+| Disc condition/thickness/runout as required | Attention required | Front discs described as used but working. Thickness, runout and minimum-limit measurements not recorded. |
 | ABS sensors/rings/wiring/warning lamp | Not checked | If fitted. |
 | Brake operation, return, binding and drag | OK | Front brake overall function reported good with minimal drag. |
 | Brake-light switches, front and rear | Not checked | |
