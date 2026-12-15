@@ -119,7 +119,7 @@ All items below remain **Not checked** unless explicitly noted in the observatio
 | Tread depth measured | Attention required | Front: operator's approximate measurement 2–3 mm at centre, around 5 mm toward side/shoulder. Rear: approx. 6–7 mm centre; possible side wear indicators appear to show 1–2 mm. Rear indicator identification and measurements require confirmation. |
 | Tyre pressures measured | Not checked | |
 | Wheels/rims/spokes/fasteners | Not checked | |
-| Wheel bearings | Not checked | |
+| Wheel bearings | OK | Front and rear bearings reported smooth with no detectable play. |
 | Wheel alignment and clearances | Not checked | |
 | Valves / TPMS if fitted | Not checked | |
 
