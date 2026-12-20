@@ -41,7 +41,7 @@ This repository is the durable record for the ongoing service and repair job on 
 ## Further confirmed details
 
 - Wheels confirmed by operator as aluminium rims with conventional spokes (not cast).
-- Replacement auxiliary lighting preference: reputable BMW GS/adventure-oriented equipment; DENALI D4 2.0 is the preferred candidate for investigation only, not ordered.
+- Auxiliary lighting: firm £200 all-in ceiling. DENALI D4 2.0 rejected on budget. Interphone LED 10W Spot pair (£127.99 observed at Sportsbikeshop UK on 20 Dec 2026) is the current preferred candidate for checks only; not ordered or approved for purchase.
 
 ## Job status
 
