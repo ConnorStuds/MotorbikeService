@@ -43,6 +43,16 @@ This repository is the durable record for the ongoing service and repair job on 
 - Wheels confirmed by operator as aluminium rims with conventional spokes (not cast).
 - Auxiliary lighting: firm £200 all-in ceiling. GIVI S312 LED pair is the preferred candidate for now, with a previous observed listing price of £155.81 (reconfirm before purchase). Not ordered or approved for purchase.
 
+## Purchasing research notes (20 December 2026)
+
+- Selected products remain GIVI S312 auxiliary light pair, Mothers Mag & Aluminium Polish MO-05100 (147 ml), and TIMCO microfibre cloths 973147 (10-pack). All are selected only; none has been ordered.
+- eBay comparison: TIMCO exact 10-pack listing was £10.60 plus £9.81 postage and estimated £2.19 import fee; not competitive with LPC Clothing's £5.89 listing (delivery terms to be checked at checkout).
+- eBay comparison: Mothers exact MO-05100 5 oz listing was £12.95 plus variable postage; other eBay listings surfaced at £11.95–£14.95 delivered. Mothers UK official price remains £7.91 before delivery; eBay is not cheaper.
+- eBay comparison: GIVI S312 exact product/EAN listing from Italy was £141.74 with free postage shown, potentially £14.07 below Sportsbikeshop's £155.81 delivered price. However, final UK VAT/import charges, checkout total, delivery terms and warranty/returns are not yet verified. Treat as a possible lead only, not a confirmed saving or supplier change. A second Italy listing at £139.23 had delivery cost unconfirmed; UK-based eBay listing was £185 plus £21.84 postage.
+- Previous non-eBay discount leads: LPC Clothing advertises 10% first-order discount (eligibility/application to TIMCO SKU untested); Sportsbikeshop price-match may be possible only if a qualifying authorised UK seller can be established. Coupon codes remain unverified until accepted in checkout.
+- Do not order based on headline prices alone. Reconfirm stock, exact model/part number, delivered total, VAT/import charges, returns and warranty at checkout. For GIVI, retain the firm £200 all-in ceiling and verify fitment/electrical/road-use suitability before purchase.
+- Detailed supplier checks and source links/findings are recorded in [parts-register.md](parts-register.md).
+
 ## Job status
 
 **Ongoing — disassembly and preliminary inspection only.** The motorcycle is a 2015 BMW G 650 GS, registration YP15 CVL. It has an aftermarket rear lowering link. The oil leak source and several preliminary safety-related observations remain unverified. No final diagnosis or handover has been recorded.
