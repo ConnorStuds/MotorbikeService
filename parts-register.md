@@ -13,3 +13,4 @@ No parts have been ordered, received or fitted. Keep supplier cost and customer 
 |---|---:|---|---|
 | Cable ties / zip ties | TBC | To buy | General workshop use; size, colour and quantity not specified. Not ordered. |
 | Wet-and-dry abrasive paper | TBC | To buy | Around 1200 grit, suitable for aluminium; intended for polishing/refinishing aluminium rims. Finer grades may be useful for finishing, but exact selection/quantity TBC. Not ordered. |
+| Mothers Mag & Aluminium Polish, standard formula (5 oz / 147 ml, product MO-05100) | 1 tub | To buy | Operator-selected polish for the aluminium rims. UK price observed at £7.91 on Mothers UK site (20 Dec 2026); reconfirm before purchase. Suitable for bare/uncoated aluminium; manufacturer says not for anodised, painted or coated metal, so confirm rim surface finish before use. Not ordered. |
