@@ -38,6 +38,11 @@ This repository is the durable record for the ongoing service and repair job on 
 - [Outstanding work](outstanding-work.md)
 - [Customer handover](customer-handover.md)
 
+## Further confirmed details
+
+- Wheels confirmed by operator as aluminium rims with conventional spokes (not cast).
+- Replacement auxiliary lighting preference: reputable BMW GS/adventure-oriented equipment; DENALI D4 2.0 is the preferred candidate for investigation only, not ordered.
+
 ## Job status
 
 **Ongoing — disassembly and preliminary inspection only.** The motorcycle is a 2015 BMW G 650 GS, registration YP15 CVL. It has an aftermarket rear lowering link. The oil leak source and several preliminary safety-related observations remain unverified. No final diagnosis or handover has been recorded.
