@@ -7,7 +7,7 @@ This repository is the durable source of truth for this motorcycle service job a
 - Preserve existing information and chronology. Do not overwrite records casually; make dated, traceable updates.
 - Treat unknown information as **TBC**. Never invent customer details, specifications, prices, approvals, work, or outcomes.
 - No photographs are required. Work from the user's written descriptions and records.
-- Keep parts, labour, and other costs itemised. Distinguish supplier cost from customer charge; record currency and whether figures include tax when known.
+- Keep parts, labour, and other costs itemised. Distinguish supplier cost from customer charge; record currency and whether figures include tax when known. In all user-facing replies and job records, display monetary prices in GBP (£) only. Convert foreign-currency catalogue prices to GBP using a current, stated exchange-rate basis/date; label estimates and keep tax/shipping uncertainty clear. Do not display foreign-currency price figures.
 - For each part record description, supplier, part number, quantity, unit/line cost, customer charge, order date, delivery status/date, fitment status/date, and any return/refund.
 - Log labour by date, task, time, rate, and charge. Do not infer time spent. Use exact minutes as source of truth when converting to hours.
 - Record inspection findings and work actually completed separately from recommendations and outstanding work.
