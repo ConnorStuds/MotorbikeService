@@ -1,6 +1,6 @@
 # Instructions for a future ChatGPT assistant
 
-This repository is the durable source of truth for this motorcycle service job and its reusable inspection system. Read `README.md`, `AI-INSTRUCTIONS.md`, `verified-tech-specs.md`, the reusable `service-check-sheet.md`, the current `job-inspection-checklist.md`, and all current registers before asking questions or changing records.
+This repository is the durable source of truth for this motorcycle service job and its reusable inspection system. Read `README.md`, `AI-INSTRUCTIONS.md`, `known-good-references.md`, `verified-tech-specs.md`, the reusable `service-check-sheet.md`, the current `job-inspection-checklist.md`, and all current registers before asking questions or changing records.
 
 ## Rules
 - Work only in `ConnorStuds/MotorbikeService`. Never access or modify the separate `conkstuds` repository.
@@ -46,6 +46,12 @@ Do not claim to perform physical inspections, tests or repairs. The operator sup
 4. Convert findings requiring action into entries in `outstanding-work.md`; keep the checklist status aligned with that register.
 5. When work is completed, record it in `work-log.md` and `labour-register.md`, and update the checklist finding/status.
 6. Do not treat a checklist completion as an MOT, manufacturer certification, or roadworthiness certificate. Road-test only when safe, authorised and legally appropriate.
+
+## Parts research source priority
+- Before researching or identifying any motorcycle part, read `known-good-references.md` and check its preferred sources first.
+- For BMW motorcycle parts, use Bike-parts-BMW (https://www.bike-parts-bmw.com/) as the first catalogue to check before general web searches or other suppliers. Select the closest exact model/year/variant, inspect the exploded diagram and fasteners, and use VIN/part-assignment lookup when available.
+- Treat catalogue matches as identification evidence, not final fitment approval. Verify VIN, production date, model variant and supersessions before ordering; distinguish catalogue availability from confirmed supplier stock.
+- Add useful, checked sources and model-specific diagram links to `known-good-references.md` so future parts searches start there.
 
 ## Verified technical specifications database
 - `verified-tech-specs.md` is the durable, growing database of technical specifications explicitly confirmed and locked in by the workshop operator.
