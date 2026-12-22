@@ -45,8 +45,8 @@ This repository is the durable record for the ongoing service and repair job on 
 ## Further confirmed details
 
 - Wheels confirmed by operator as aluminium rims with conventional spokes (not cast).
-- Auxiliary lighting: operator confirmed the Sportsbikeshop listing [product 2605920](https://www.sportsbikeshop.co.uk/motorcycle_parts/content_prod/2605920) as the chosen option on 22 December 2026. Firm £200 all-in ceiling remains. Not yet ordered or fitted; confirm exact kit identity, current delivered price and suitability before fitment.
-- Lower engine protection bar fixing bolt selected by operator: BMW HEX BOLT WITH WASHER, part 07 11 9 904 589, item 06 in Bike-parts-BMW diagram 77_0104. Catalogue price checked 22 December 2026: €0.97 each excluding tax. Not ordered; UK checkout VAT, GBP price and delivery remain TBC.
+- Auxiliary lighting: operator confirmed GIVI S312 via Sportsbikeshop [product 2605920](https://www.sportsbikeshop.co.uk/motorcycle_parts/content_prod/2605920) on 22 December 2026. Listing checked 22 December 2026: £172.22 with free UK delivery; VAT assumed included in UK consumer price, confirm at checkout. Firm £200 all-in ceiling remains. Not ordered or fitted; confirm fitment, electrical suitability and road-use compliance.
+- BMW HEX BOLT WITH WASHER, part 07 11 9 904 589, item 06 in Bike-parts-BMW diagram 77_0104, selected by operator. Catalogue price converted to £0.81 excluding VAT using the ECB 22 December 2026 reference rate; estimated £0.97 including assumed 20% UK VAT. Delivery and UK checkout price TBC. Not ordered.
 - New OEM BMW oil tank price quoted by operator: £157.70 + VAT (indicative £189.24 including 20% VAT). Not ordered; exact part number and whether replacement is required remain TBC.
 
 ## Purchasing research notes (20 December 2026)
