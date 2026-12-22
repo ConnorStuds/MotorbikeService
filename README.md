@@ -41,7 +41,8 @@ This repository is the durable record for the ongoing service and repair job on 
 ## Further confirmed details
 
 - Wheels confirmed by operator as aluminium rims with conventional spokes (not cast).
-- Auxiliary lighting: firm £200 all-in ceiling. GIVI S312 LED pair is the preferred candidate for now, with a previous observed listing price of £155.81 (reconfirm before purchase). Not ordered or approved for purchase.
+- Auxiliary lighting: operator confirmed the Sportsbikeshop listing [product 2605920](https://www.sportsbikeshop.co.uk/motorcycle_parts/content_prod/2605920) as the chosen option on 22 December 2026. Firm £200 all-in ceiling remains. Not yet ordered or fitted; confirm exact kit identity, current delivered price and suitability before fitment.
+- New OEM BMW oil tank price quoted by operator: £157.70 + VAT (indicative £189.24 including 20% VAT). Not ordered; exact part number and whether replacement is required remain TBC.
 
 ## Purchasing research notes (20 December 2026)
 
