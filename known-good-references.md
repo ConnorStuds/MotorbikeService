@@ -1,6 +1,6 @@
 # Known-good parts and technical references
 
-This is the workshop's preferred starting-point reference list. When the operator asks to identify or source a motorcycle part, check the applicable reference here first, before general web searches or other suppliers. Use the catalogue for identification and diagram navigation, then verify exact fitment by VIN/model variant before ordering.
+This is the workshop's preferred starting-point reference list. When the operator asks to identify or source a motorcycle part, check the applicable reference here first, before general web searches or other suppliers. Use the catalogue for identification and diagram navigation, then verify exact fitment by VIN/model variant before ordering. Display all prices in job records and user-facing replies in GBP (£) only; convert foreign-currency catalogue prices using a current exchange rate and record the rate/date and tax/shipping assumptions without displaying the foreign-currency amount.
 
 ## Preferred BMW Motorrad parts catalogue
 
