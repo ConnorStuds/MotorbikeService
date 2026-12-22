@@ -19,6 +19,10 @@ This repository is the durable record for the ongoing service and repair job on 
 - Keep customer-reported symptoms, workshop observations, confirmed diagnoses, recommendations and completed work distinct.
 - Use the status key in the check sheet consistently. Never mark a check OK unless it has actually been performed.
 
+## Parts and technical reference sources
+
+[Known-good references](known-good-references.md) records preferred catalogues and sources. For BMW motorcycle parts, check Bike-parts-BMW first, then verify exact VIN/model fitment before ordering.
+
 ## Technical reference database
 
 [verified-tech-specs.md](verified-tech-specs.md) is the growing database of technical specifications that the workshop operator explicitly confirms and asks to lock in. Future assistants must read it before technical work and add entries only under the confirmation rules in [AI-INSTRUCTIONS.md](AI-INSTRUCTIONS.md).
