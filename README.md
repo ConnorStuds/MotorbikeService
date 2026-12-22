@@ -46,6 +46,7 @@ This repository is the durable record for the ongoing service and repair job on 
 
 - Wheels confirmed by operator as aluminium rims with conventional spokes (not cast).
 - Auxiliary lighting: operator confirmed the Sportsbikeshop listing [product 2605920](https://www.sportsbikeshop.co.uk/motorcycle_parts/content_prod/2605920) as the chosen option on 22 December 2026. Firm £200 all-in ceiling remains. Not yet ordered or fitted; confirm exact kit identity, current delivered price and suitability before fitment.
+- Lower engine protection bar fixing bolt selected by operator: BMW HEX BOLT WITH WASHER, part 07 11 9 904 589, item 06 in Bike-parts-BMW diagram 77_0104. Catalogue price checked 22 December 2026: €0.97 each excluding tax. Not ordered; UK checkout VAT, GBP price and delivery remain TBC.
 - New OEM BMW oil tank price quoted by operator: £157.70 + VAT (indicative £189.24 including 20% VAT). Not ordered; exact part number and whether replacement is required remain TBC.
 
 ## Purchasing research notes (20 December 2026)
