@@ -24,7 +24,7 @@ Catalogue diagram: [Engine protection bar — G 650 GS from 2010, R13 (0188/0189
 - Item 03 — HEX BOLT WITH WASHER: **07 11 9 906 675**.
 - Item 04 — WASHER: **07 11 9 907 030**.
 - Item 05 — SELF-LOCKING HEX NUT: **07 12 9 906 196**.
-- Item 06 — HEX BOLT WITH WASHER: **07 11 9 904 589**.
+- Item 06 — HEX BOLT WITH WASHER: **07 11 9 904 589** (07119904589); catalogue price checked 22 Dec 2026: **€0.97 each excluding tax**. Operator selected this as the required lower protection-bar bolt. UK GBP price, VAT at checkout and delivery remain unconfirmed.
 - The page is the 2010 G 650 GS R13 (0188/0189) catalogue diagram and its model selector lists years through 2015. Treat it as a strong catalogue match for the 2015 job, but confirm by VIN/part assignment before ordering.
 - The bars are the lower engine protection bars associated with the aluminium engine guard, not upper side crash bars.
 - Related aluminium engine guard diagram: [Engine guard, aluminium — G 650 GS from 2010](https://www.bike-parts-bmw.com/bmw-motorcycle/G%20650/2010/G-650-GS-11-0188_0189_/R13-01880189-/Special-accessories-motorcycle/Engine-guard-aluminium/5/77_0405/77/532520188); item 01 part number **51 47 7 655 605**.
