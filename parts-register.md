@@ -9,6 +9,8 @@ No parts have been ordered, received or fitted. Keep supplier cost and customer 
 
 | P-003 | Replacement oil tank, new OEM BMW | BMW | TBC | 1 (provisional) | £157.70 + VAT (quoted by operator) | £189.24 including VAT at assumed 20% | TBC | No | No | No | N/A | Price supplied by operator on 22 Dec 2026. VAT-inclusive figure calculated at 20%; confirm applicable VAT and current BMW price. Whether replacement is required/authorised, exact part number and availability remain TBC. |
 
+| P-004 | Lower engine protection bar set (existing lower bash-bar assembly identification; not a new purchase instruction) | BMW Motorrad catalogue via Bike-parts-BMW | 71 60 7 653 858 (set); individual bar 71 60 7 653 859 | TBC | TBC | TBC | TBC | No | No | No | N/A | Identified in G 650 GS R13 (0188/0189) 2010-on Special Accessories diagram 77_0104, which lists model years through 2015. Associated diagram fasteners: 07 11 9 906 675, 07 11 9 907 030, 07 12 9 906 196 and 07 11 9 904 589. Catalogue showed set and individual bar as not available on 22 Dec 2026. Strong catalogue match, but verify VIN/part assignment and compare the existing removed bars before ordering. Reference saved in known-good-references.md. |
+
 ## Workshop consumables shopping list
 
 | Item | Quantity | Status | Notes |
